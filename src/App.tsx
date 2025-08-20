@@ -1,0 +1,40 @@
+import './App.css'
+import Home from './pages/Home'
+
+function App() {
+
+
+  return (
+    <>
+      <div className="w-screen h-screen flex flex-col">
+        {/* Navbar component */}
+            <div className="w-full h-12 bg-wso2-orange flex justify-between items-center text-white px-12">
+              {/* Brand name */}
+              <div className="w-fit h-full flex items-center justify-center">
+                <p className='text-2xl font-bold'>Accounts Central</p>
+              </div>
+              {/* User profile section */}
+              <div className="w-fit h-full flex items-center">
+                <div className="flex flex-col">
+                  <div className="w-full font-bold flex items-end justify-end">
+                    <p>John Smith</p>
+                  </div>
+                  <div className="w-full flex-1 text-sm flex items-start justify-end">
+                    <p>Premium Account</p>
+                  </div>
+                </div>                
+                <div className="w-12 h-12 flex items-center justify-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#FFFFFF"><path d="M120-160v-94q0-38 19-65t49-41q67-30 128.5-45T440-420q26 0 50.5 2.5T541-410q-5 58 21.5 109.5T640-220v60H120ZM760-13l-60-60v-186q-44-13-72-49.5T600-393q0-58 41-99t99-41q58 0 99 41t41 99q0 45-25.5 80T790-263l50 50-60 60 60 60-80 80ZM440-500q-63 0-106.5-43.5T290-650q0-63 43.5-106.5T440-800q63 0 106.5 43.5T590-650q0 63-43.5 106.5T440-500Zm300 127q17 0 28.5-11.5T780-413q0-17-11.5-28.5T740-453q-17 0-28.5 11.5T700-413q0 17 11.5 28.5T740-373Z"/></svg>
+                </div>
+              </div>
+            </div>
+        
+            <Home />
+          
+
+      </div>
+    </>
+  )
+}
+
+export default App
